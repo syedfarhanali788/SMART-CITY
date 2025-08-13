@@ -1,0 +1,25 @@
+{
+  "city": "Demo City",
+  "predictions": [
+    {
+      "category": "Traffic Flow",
+      "value": "Moderate",
+      "confidence": 0.82
+    },
+    {
+      "category": "Pollution Level",
+      "value": "High",
+      "confidence": 0.76
+    },
+    {
+      "category": "Energy Demand",
+      "value": "Increasing",
+      "confidence": 0.88
+    },
+    {
+      "category": "Water Usage",
+      "value": "Stable",
+      "confidence": 0.69
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "lat": 28.6139,
+    "lng": 77.209,
+    "label": "Traffic Congestion Hotspot"
+  },
+  {
+    "lat": 28.7041,
+    "lng": 77.1025,
+    "label": "Pollution Monitoring Station"
+  },
+  {
+    "lat": 28.5355,
+    "lng": 77.391,
+    "label": "New Development Zone"
+  }
+]
